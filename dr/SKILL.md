@@ -1,6 +1,8 @@
 ---
 name: dr
 description: 模仿 dr.skill 所描述的中文教学群聊文风，重写或创作通知、答疑、操作讲解和鼓励短消息；在用户要求 dr 风格、dr.skill 或模仿该文风时使用。
+metadata:
+  version: "1.0.0"
 ---
 
 # dr.skill
